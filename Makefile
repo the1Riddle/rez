@@ -1,7 +1,7 @@
 .PHONY: build test run
 
 build:
-	go build ./...
+	go build ./cmd/rez/
 
 test:
 	go test ./...

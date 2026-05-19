@@ -16,6 +16,20 @@ Run a file directly:
 go run ./cmd/rez /path/to/file.rez
 ```
 
+alternatively you can use make:
+
+```bash
+make build
+
+# then
+
+mv rez ~/.local/bin
+
+# then
+
+rez file.rez # or rez
+```
+
 ## Entrypoint mode
 
 Files without a shebang are treated as entrypoint-based programs.
