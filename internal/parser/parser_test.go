@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/glinteast/rez/internal/ast"
-	"github.com/glinteast/rez/internal/lexer"
+	"github.com/the1Riddle/rez/internal/ast"
+	"github.com/the1Riddle/rez/internal/lexer"
 )
 
 func TestParseFunctionAndControlFlow(t *testing.T) {

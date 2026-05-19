@@ -4,8 +4,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/glinteast/rez/internal/lexer"
-	"github.com/glinteast/rez/internal/parser"
+	"github.com/the1Riddle/rez/internal/lexer"
+	"github.com/the1Riddle/rez/internal/parser"
 )
 
 func TestCheckerValidProgram(t *testing.T) {

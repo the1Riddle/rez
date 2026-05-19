@@ -6,7 +6,7 @@ import (
 	"io"
 	"strings"
 
-	"github.com/glinteast/rez/internal/run"
+	"github.com/the1Riddle/rez/internal/run"
 )
 
 	const (

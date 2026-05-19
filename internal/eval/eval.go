@@ -6,8 +6,8 @@ import (
 	"io"
 	"strings"
 
-	"github.com/glinteast/rez/internal/ast"
-	"github.com/glinteast/rez/internal/object"
+	"github.com/the1Riddle/rez/internal/ast"
+	"github.com/the1Riddle/rez/internal/object"
 )
 
 var (
