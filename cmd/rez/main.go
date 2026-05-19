@@ -5,8 +5,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/glinteast/rez/internal/repl"
-	"github.com/glinteast/rez/internal/run"
+	"github.com/the1Riddle/rez/internal/repl"
+	"github.com/the1Riddle/rez/internal/run"
 )
 
 func main() {
