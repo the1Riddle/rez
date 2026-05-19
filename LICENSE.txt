@@ -1,0 +1,17 @@
+FUN License (v1.0)
+Copyright (c) 2026 rez
+
+This software was made purely for fun. Let's keep it that way.
+
+Permission is hereby granted, free of charge, to anyone who wants it, to use,
+copy, modify, merge, publish, distribute, sublicense, sell, or do whatever the
+hell you want with this software as long as you enjoy doing it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. 
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
