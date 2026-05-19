@@ -43,3 +43,6 @@ go run ./cmd/rez /path/to/file.rez
 - `/home/runner/work/rez/rez/testdata`: sample programs
 
 See `/home/runner/work/rez/rez/SPEC.md` for grammar and semantics.
+
+> Oooh, and it is AI-powered, btw :D <br>
+> Maybe try using it to see if really is.
