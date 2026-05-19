@@ -3,7 +3,7 @@ package lexer
 import (
 	"testing"
 
-	"github.com/glinteast/rez/internal/token"
+	"github.com/the1Riddle/rez/internal/token"
 )
 
 func TestNextToken(t *testing.T) {

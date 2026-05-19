@@ -5,13 +5,13 @@ import (
 	"io"
 	"strings"
 
-	"github.com/glinteast/rez/internal/ast"
-	"github.com/glinteast/rez/internal/eval"
-	"github.com/glinteast/rez/internal/lexer"
-	"github.com/glinteast/rez/internal/object"
-	"github.com/glinteast/rez/internal/parser"
-	"github.com/glinteast/rez/internal/token"
-	"github.com/glinteast/rez/internal/typesys"
+	"github.com/the1Riddle/rez/internal/ast"
+	"github.com/the1Riddle/rez/internal/eval"
+	"github.com/the1Riddle/rez/internal/lexer"
+	"github.com/the1Riddle/rez/internal/object"
+	"github.com/the1Riddle/rez/internal/parser"
+	"github.com/the1Riddle/rez/internal/token"
+	"github.com/the1Riddle/rez/internal/typesys"
 )
 
 type Runner struct {

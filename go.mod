@@ -1,3 +1,3 @@
-module github.com/glinteast/rez
+module github.com/the1Riddle/rez
 
 go 1.22

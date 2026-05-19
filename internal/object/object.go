@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/glinteast/rez/internal/ast"
+	"github.com/the1Riddle/rez/internal/ast"
 )
 
 type ObjectType string

@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"strings"
 
-	"github.com/glinteast/rez/internal/token"
+	"github.com/the1Riddle/rez/internal/token"
 )
 
 type Node interface {
